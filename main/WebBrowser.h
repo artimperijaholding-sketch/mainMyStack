@@ -13,5 +13,6 @@ public:
     std::string back();
 	std::string forward();
 	void showHistory();
+	
 };
 

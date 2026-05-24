@@ -51,5 +51,6 @@ void WebBrowser::showHistory()
 	backHistory.show();
 	std::cout<<"Forward History: " << std::endl;
 	forwardHistory.show();
-	std::cout<<"=============================="<<std::endl;
+	std::cout<<std::endl;
+
 }
